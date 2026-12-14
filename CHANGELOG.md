@@ -6,6 +6,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.11.5] - 2026-12-14
+### Changed
+- **Docs redirect to catalystcentersdk**: every page of these docs now sends readers to the catalystcentersdk docs at https://catalystcentersdk.readthedocs.io, to the same page when it exists there and to the API index otherwise.
+- **API reference split into pages**: the single API page (about 31 MB) is now an index with one page per version and one per API group. The quickstart links the summaries of 2.3.5.3, 2.3.7.6, 2.3.7.9, 3.1.3.0 and 3.1.6.0 instead of 2.2.2.3, 2.2.3.3 and 2.3.3.0.
+
+### Fixed
+- **Read the Docs build**: builds failed with `ModuleNotFoundError: No module named 'vcs_versioning'`, so the published docs stopped updating. The build now uses Python 3.12 and installs the package with pip.
+- **3.1.6.0 summary table**: 14 misaligned rows kept the table from rendering. It shows again, and its links to the Cisco IMC and User and Roles groups work, as does the EoX link in the 2.3.5.3 table.
+
+### Removed
+- The PDF, ePub and zipped HTML downloads of the docs, and the `[source]` links next to each method. Both made the build too slow for Read the Docs.
+
 ## [2.11.4] - 2026-05-07
 ### Fixed
 - **Authorization retries not applying to auth requests (PR #248)**: The `Authentication` class was issuing token requests via bare `requests.post()` calls, bypassing any `urllib3.Retry` adapter configured on the session. This meant user-configured retry logic — intended to handle intermittent network issues — was silently ignored during authentication. `Authentication` now accepts an optional `requests.Session` and uses it for token requests, so retry adapters apply uniformly across all SDK calls.
@@ -876,4 +888,5 @@ respond with a binary.
 [2.11.2]: https://github.com/cisco-en-programmability/dnacentersdk/compare/v2.11.1...v2.11.2
 [2.11.3]: https://github.com/cisco-en-programmability/dnacentersdk/compare/v2.11.2...v2.11.3
 [2.11.4]: https://github.com/cisco-en-programmability/dnacentersdk/compare/v2.11.3...v2.11.4
-[Unreleased]: https://github.com/cisco-en-programmability/dnacentersdk/compare/v2.11.4...develop
+[2.11.5]: https://github.com/cisco-en-programmability/dnacentersdk/compare/v2.11.4...v2.11.5
+[Unreleased]: https://github.com/cisco-en-programmability/dnacentersdk/compare/v2.11.5...develop

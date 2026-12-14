@@ -1,0 +1,73 @@
+.. currentmodule:: dnacentersdk.api.v3_1_6_0
+
+=====================
+DNACenterAPI v3.1.6.0
+=====================
+
+API groups available in the :class:`~dnacentersdk.DNACenterAPI` object for version ``3.1.6.0``. Each group has its own page.
+
+API groups
+----------
+
+.. autosummary::
+    :toctree: generated
+    :template: autosummary/api_group.rst
+    :nosignatures:
+
+    ai_endpoint_analytics.AiEndpointAnalytics
+    application_policy.ApplicationPolicy
+    applications.Applications
+    authentication_management.AuthenticationManagement
+    backup.Backup
+    cisco_imc.CiscoIMC
+    cisco_trusted_certificates.CiscoTrustedCertificates
+    clients.Clients
+    command_runner.CommandRunner
+    compliance.Compliance
+    configuration_archive.ConfigurationArchive
+    configuration_templates.ConfigurationTemplates
+    device_onboarding_pnp.DeviceOnboardingPnp
+    device_replacement.DeviceReplacement
+    devices.Devices
+    disaster_recovery.DisasterRecovery
+    discovery.Discovery
+    eox.Eox
+    event_management.EventManagement
+    fabric_wireless.FabricWireless
+    file.File
+    health_and_performance.HealthAndPerformance
+    industrial_configuration.IndustrialConfiguration
+    issues.Issues
+    itsm.Itsm
+    itsm_integration.ItsmIntegration
+    know_your_network.KnowYourNetwork
+    lan_automation.LanAutomation
+    licenses.Licenses
+    network_settings.NetworkSettings
+    path_trace.PathTrace
+    platform.Platform
+    reports.Reports
+    restore.Restore
+    sda.Sda
+    security_advisories.SecurityAdvisories
+    sensors.Sensors
+    site_design.SiteDesign
+    sites.Sites
+    software_image_management_swim.SoftwareImageManagementSwim
+    system_settings.SystemSettings
+    system_software_upgrade.SystemSoftwareUpgrade
+    tag.Tag
+    task.Task
+    topology.Topology
+    user_and_roles.UserandRoles
+    users.Users
+    wired.Wired
+    wireless.Wireless
+
+
+.. _v3_1_6_0 summary:
+
+v3.1.6.0 summary
+----------------
+
+.. include:: api_structure_table_v3_1_6_0.rst
