@@ -1,0 +1,6 @@
+{% extends "!layout.html" %}
+{%- block extrahead %}
+{{ super() }}
+{%- set target = "api/api" if pagename.startswith(("api/v", "api/generated/")) else pagename %}
+<meta http-equiv="refresh" content="0; url=https://catalystcentersdk.readthedocs.io/en/latest/{{ target }}.html">
+{%- endblock %}

@@ -278,19 +278,19 @@ A summary of the structure is available for each version supported
 
 
 
-+ :ref:`v2.2.2.3 <v2_2_2_3 summary>`
-
-
-+ :ref:`v2.2.3.3 <v2_2_3_3 summary>`
-
-
-+ :ref:`v2.3.3.0 <v2_3_3_0 summary>`
-
-
 + :ref:`v2.3.5.3 <v2_3_5_3 summary>`
 
 
 + :ref:`v2.3.7.6 <v2_3_7_6 summary>`
+
+
++ :ref:`v2.3.7.9 <v2_3_7_9 summary>`
+
+
++ :ref:`v3.1.3.0 <v3_1_3_0 summary>`
+
+
++ :ref:`v3.1.6.0 <v3_1_6_0 summary>`
 
 You can easily access and call any of these methods directly from your
 :class:`DNACenterAPI` connection object:

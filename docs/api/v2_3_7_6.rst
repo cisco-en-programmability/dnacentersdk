@@ -1,0 +1,66 @@
+.. currentmodule:: dnacentersdk.api.v2_3_7_6
+
+=====================
+DNACenterAPI v2.3.7.6
+=====================
+
+API groups available in the :class:`~dnacentersdk.DNACenterAPI` object for version ``2.3.7.6``. Each group has its own page.
+
+API groups
+----------
+
+.. autosummary::
+    :toctree: generated
+    :template: autosummary/api_group.rst
+    :nosignatures:
+
+    ai_endpoint_analytics.AIEndpointAnalytics
+    application_policy.ApplicationPolicy
+    applications.Applications
+    authentication_management.AuthenticationManagement
+    cisco_trusted_certificates.CiscoTrustedCertificates
+    clients.Clients
+    command_runner.CommandRunner
+    compliance.Compliance
+    configuration_archive.ConfigurationArchive
+    configuration_templates.ConfigurationTemplates
+    device_onboarding_pnp.DeviceOnboardingPnp
+    device_replacement.DeviceReplacement
+    devices.Devices
+    disaster_recovery.DisasterRecovery
+    discovery.Discovery
+    eox.EoX
+    event_management.EventManagement
+    fabric_wireless.FabricWireless
+    file.File
+    health_and_performance.HealthAndPerformance
+    issues.Issues
+    itsm.Itsm
+    itsm_integration.ItsmIntegration
+    lan_automation.LanAutomation
+    licenses.Licenses
+    network_settings.NetworkSettings
+    path_trace.PathTrace
+    platform.Platform
+    reports.Reports
+    sda.Sda
+    security_advisories.SecurityAdvisories
+    sensors.Sensors
+    site_design.SiteDesign
+    sites.Sites
+    software_image_management_swim.SoftwareImageManagementSwim
+    system_settings.SystemSettings
+    tag.Tag
+    task.Task
+    topology.Topology
+    user_and_roles.UserandRoles
+    users.Users
+    wireless.Wireless
+
+
+.. _v2_3_7_6 summary:
+
+v2.3.7.6 summary
+----------------
+
+.. include:: api_structure_table_v2_3_7_6.rst
